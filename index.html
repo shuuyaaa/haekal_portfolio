@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Systems Portfolio // Alpha v3.0</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-terminal">
+                <span class="term-line">> INITIALIZING CORE_SYSTEM...</span>
+                <span class="term-line">> LOADING COMPONENT MATRICES...</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-overlay"></div>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">Haekal<span>Portfolio</span></a>
+            <nav class="nav-links">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#portfolio" class="nav-item">Portfolio</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="section section-dark hero-section" id="home">
+        <div class="wrapper">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <div class="rect-badge"><span class="pulse-dot"></span> Available for Intern</div>
+                    <h1 class="hero-title">Electrical Engineering<br><span class="sub-hero">Student</span></h1>
+                    <h3 class="hero-subtitle" id="typing-text"></h3>
+                    <p class="hero-lead">
+                        Exploring embedded systems, autonomous systems, signal processing, and business development. Passionate about creating technology that solves real problems while growing people and organizations.
+                    </p>
+                    <div class="tech-tags">
+                        <span>Signal Processing</span>
+                        <span>Engineering Leadership</span>
+                        <span>Business Development</span>       
+                    </div>
+                </div>
+                
+                <div class="hero-visual" id="lanyard-bounds">
+                    <div class="lanyard-wrapper" id="lanyard-follower">
+                        <div class="lanyard-strap"></div>
+                        <div class="lanyard-clip"></div>
+                        <div class="id-card-frame">
+                            <div class="id-card-inner">
+                                <div class="card-chip-sensor"></div>
+                                <img src="assets/identity_potrait.jpeg" alt="Identity Portrait">
+                                <div class="id-card-badge">e64 / 8203</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light border-top-bottom" id="about">
+        <div class="wrapper">
+            <div class="section-grid">
+                <div class="section-header">
+                    <span class="section-num">01 //</span>
+                    <h2 class="section-title">Core Identity</h2>
+                    
+                    <div class="about-portrait-frame">
+                        <img src="assets/Gemini_Generated_Image_nmcmpjnmcmpjnmcm.png    " alt="About Profile Frame">
+                        <span class="frame-tag">e64 / 8203</span>
+                    </div>
+                </div>
+                <div class="section-content">
+                    <div class="about-brutalist-box">
+                        <p class="about-statement">
+                            Electrical Engineering undergraduate passionate about signal processing, autonomous systems, and leadership. I enjoy building intelligent technologies while exploring people development and business strategy.
+                        
+                        <div class="motto-border-box">
+                            <span class="box-tag">MOTTO jos jis//</span>
+                            <blockquote class="motto-text">
+                                "be the best, or be nothing error"
+                            </blockquote>
+                        </div>
+
+                        <div class="action-grid-borders">
+                            <a href="assets/curriculumvitae.pdf" class="border-action-btn" download="CV_Haekal.pdf">
+                                <span class="btn-meta">FILE: DOWNLOAD_CV</span>
+                                <strong><i class="fa-solid fa-download"></i> GET CURRICULUM VITAE</strong>
+                            </a>
+                            <a href="#portfolio" class="border-action-btn">
+                                <span class="btn-meta">Experience</span>
+                                <strong><i class="fa-solid fa-arrow-down-long"></i> EXPLORE MY JOURNEY</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="portfolio">
+        <div class="wrapper">
+            
+            <div class="portfolio-showcase-header">
+                <h2 class="showcase-main-title">Portfolio Showcase</h2>
+                <p class="showcase-main-subtitle">Explore my journey through projects, experiance, and achievements.</p>
+            </div>
+
+            <div class="tab-pill-container">
+                <button class="tab-pill-btn active" data-target="projects">Projects</button>
+                <button class="tab-pill-btn" data-target="experience">Experience</button>
+                <button class="tab-pill-btn" data-target="Achievements">Achievements</button>
+            </div>
+
+            <div class="tab-matrix-wrapper">
+                
+                <div class="matrix-pane active" id="pane-projects">
+                    <div class="project-horizontal-scroll">
+                        
+                        <div class="project-side-card">
+                            <div class="project-card-visual">
+                                <img src="assets/WhatsApp Image 2026-06-24 at 20.50.29.jpeg" alt="Project Slot 1">
+                            </div>
+                            <div class="project-card-body">
+                                <span class="item-timeline">Inovasi Muda Scholarship</span>
+                                <h4 class="item-heading">Desa Inovasi: Community-Based Sustainable Agriculture Program</h4>
+                                <p class="item-desc">Designed a three-month community empowerment program in collaboration with KWT Arimbi to strengthen local food security through sustainable agriculture. Developed a complete project framework including problem analysis, Theory of Change, Logical Framework, implementation plan, monitoring & evaluation, stakeholder mapping, and expected program outcomes aligned with the Sustainable Development Goals (SDGs).</p>
+                            </div>
+                        </div>
+
+                        <div class="project-side-card">
+                            <div class="project-card-visual">
+                                <img src="assets/Screenshot 2026-06-24 205701.png" alt="Project Slot 1">
+                            </div>
+                            <div class="project-card-body">
+                                <span class="item-timeline">Inovasi Muda Scholarship</span>
+                                <h4 class="item-heading">Smart Greenhouse: Solar-Powered Drip Irrigation System    </h4>
+                                <p class="item-desc">Designed a smart greenhouse concept powered by solar energy and integrated with IoT-based monitoring to improve agricultural efficiency. The system combines automated drip irrigation, precision fertigation, real-time environmental sensors, and farmer training to reduce water consumption, increase crop productivity, and promote sustainable agriculture through climate-resilient technology.</p>
+                            </div>
+                        </div>
+
+                        
+
+                    </div>
+                </div>
+
+                <div class="matrix-pane" id="pane-experience">
+                    <div class="showcase-cards-list">
+                        
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/evol.jpg" alt="Experience Slot 1">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">APR 2026— PRESENT</span>
+                                <h4 class="item-heading">Head of Division Equipment & Logistics </h4>
+                                <span class="item-sub-heading">EVOLUTION 2026 – ELECTRICAL DEPARTEMENT</span>
+                                <p class="item-desc">Managed event logistics by overseeing equipment preparation, inventory, and distribution while coordinating with cross-functional teams to ensure smooth and efficient event operations.</p>
+                            </div>      
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/expert_staff_exp.jpg" alt="Experience Slot 2">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">MAY 2026 - PRESENT</span>
+                                <h4 class="item-heading">Expert Staff Equipment & Logistics</h4>
+                                <span class="item-sub-heading">EXP 2026 – BEM FTEIC ITS</span>
+                                <p class="item-desc">Managed event logistics by overseeing equipment preparation, inventory, and distribution while coordinating with cross-functional teams to ensure smooth and efficient event operations.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/lingpus.jpg" alt="Experience Slot 2">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">MAR 2026 — PRESENT</span>
+                                <h4 class="item-heading">Staff Lingkar Kampus</h4>
+                                <span class="item-sub-heading">Himpunan Mahasiswa Teknik Elektro ITS</span>
+                                <p class="item-desc">Contribute to strengthening the internal culture of the student association by organizing programs that foster member engagement, talent development, and a strong sense of community through collaborative and people-centered initiatives.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/anr.jpeg" alt="Experience Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">NOV 2024 — PRESENT</span>
+                                <h4 class="item-heading">Senior Finance Support – Fundraiser</h4>
+                                <span class="item-sub-heading">Anargya ITS EV Team</span>
+                                <p class="item-desc">Developed sponsorship proposals, engaged potential partners, and coordinated funding progress to support the team's operational and competition activities.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/INCLE.jpg" alt="Experience Slot 4">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">JUL 2025 — AUG 2025</span>
+                                <h4 class="item-heading">Equipment & Logistics Staff</h4>
+                                <span class="item-sub-heading">INCLEANATION 2025 – BEM FTEIC ITS</span>
+                                <p class="item-desc">Supported event logistics by organizing equipment distribution and collaborating with multiple divisions to ensure operational readiness throughout the event.</p>
+                            </div>
+                        </div>
+
+                          <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/exp25.jpg" alt="Experience Slot 5">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">APR 2025 — JUN 2025</span>
+                                <h4 class="item-heading">Equipment & Logistics Staff</h4>
+                                <span class="item-sub-heading">EXP 2025 – BEM FTEIC ITS</span>
+                                <p class="item-desc">Assisted in equipment management and logistics coordination to ensure efficient event preparation and seamless execution.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="matrix-pane" id="pane-Achievements">
+                    <div class="showcase-cards-list">
+                        
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/cyber.jpg" alt="Certificate Slot 1">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2026</span>
+                                <h4 class="item-heading">1st Place Winner – CyberHack 2026</h4>
+                                <span class="item-sub-heading">National Cyber Security Competition</span>
+                               <p class="item-desc">
+                                    Developed <strong>AromeOS</strong>, an Edge AI and IoT-based manufacturing intelligence platform
+                                    designed to optimize production efficiency, monitor operations in real time, and address
+                                    manufacturing bottlenecks through data-driven insights.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/pertamina.jpg" alt="Certificate Slot 2">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2025</span>
+                                <h4 class="item-heading">Pertamina Muda Scholarship Awardee</h4>
+                                <span class="item-sub-heading">Pertamina Foundation</span>
+                                <p class="item-desc">Selected as a scholarship awardee based on an innovation proposal focused on sustainable
+                                     energy solutions and technology-driven community development.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/imud.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2025</span>
+                                <h4 class="item-heading">Inovasi Muda Scholarship Awardee</h4>
+                                <span class="item-sub-heading">Yayasan Inovasi Muda</span>
+                                <p class="item-desc"> Recognized for proposing an innovative technology solution with potential social impact,
+        demonstrating creativity, problem-solving, and leadership.</p>
+                            </div>
+                        </div>
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/JAGOAN.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">WordPress Developer Internship Certificate</h4>
+                                <span class="item-sub-heading">Jagoan Hosting Indonesia</span>
+                                <p class="item-desc"> Recognized for proposing an innovative technology solution with potential social impact,
+        demonstrating creativity, problem-solving, and leadership.</p>
+                            </div>
+                        </div>
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Enterprise Networking, Security, and Automation.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">CCNAv7: Enterprise Networking, Security, and Automation</h4>
+                                <span class="item-sub-heading">Cisco Networking Academy</span>
+                                <p class="item-desc"> Successfully completed a professional internship as a WordPress Developer, gaining practical experience in website development, customization, maintenance, and client-based web solutions.
+    </p></p>
+                            </div>
+                        </div>
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Switching, Routing, and Wireless Essentials.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">CCNAv7: Switching, Routing, and Wireless Essentials</h4>
+                                <span class="item-sub-heading">Cisco Networking Academy</span>
+                                <p class="item-desc"> Gained practical knowledge of switching, routing, VLAN configuration, wireless networking, and network troubleshooting using Cisco technologies.
+    </p>.</p>
+                            </div>
+                        </div>
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Introduction to Networks.jpg"Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">CCNAv7: Introduction to Networks</h4>
+                                <span class="item-sub-heading">Cisco Networking Academy</span>
+                                <p class="item-desc"> RLearned networking fundamentals including IP addressing, Ethernet technologies, network protocols, and router and switch configuration.
+    </p></p>
+                            </div>
+                        </div>
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/CyberOps Associate.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">Cisco CyberOps Associate</h4>
+                                <span class="item-sub-heading">Cisco Networking Academy</span>
+                                <p class="item-desc"> Validated skills in Security Operations Center (SOC), threat monitoring, incident response, and cybersecurity operations.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Cyber security CERTIPORT.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">Cybersecurity Certification</h4>
+                                <span class="item-sub-heading">Certiport – A Pearson VUE Business</span>
+                                <p class="item-desc">Demonstrated competency in cybersecurity principles, threat identification, risk management, and digital security best practices.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Junior Network Administrator.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">Junior Network Administrator<</h4>
+                                <span class="item-sub-heading">Telkom Indonesia</span>
+                                <p class="item-desc">Certified in configuring, managing, and maintaining computer networks, including routing, switching, and network troubleshooting.</p>
+                            </div>
+                        </div>
+
+                        <div class="matrix-item-card">
+                            <div class="matrix-card-visual">
+                                <img src="assets/Junior Web Developer.jpg" alt="Certificate Slot 3">
+                            </div>
+                            <div class="matrix-card-body">
+                                <span class="item-timeline">2024</span>
+                                <h4 class="item-heading">Junior Web Developer</h4>
+                                <span class="item-sub-heading">Telkom Indonesia</span>
+                                <p class="item-desc"> Certified in front-end and back-end web development, database integration, website deployment, and web application fundamentals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light border-top-bottom" id="contact">
+        <div class="wrapper">
+            <div class="section-grid">
+                <div class="section-header">
+                    <span class="section-num">02 //</span>
+                    <h2 class="section-title">Connectivity</h2>
+                </div>
+                <div class="section-content">
+                    <div class="contact-box">
+                        <p class="contact-lead">I'm always open to collaborating on technology, sustainability, research, and software development projects. Whether you have an innovative idea, a potential partnership, or simply want to connect, feel free to reach out and let's create solutions that make a real impact.</p>
+                        <div class="contact-methods">
+                            <a href="mailto:placeholder@domain.com" class="contact-link-card">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <span>Gmail</span>
+                                    <strong>haekalpersonal22ir@gmail.com</strong>
+                                </div>
+                            </a>
+                            <a href="#" target="_blank" class="contact-link-card">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <div>
+                                    <span>Linkedin</span>
+                                    <strong>linkedin.com/haekaldevelop22</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrapper footer-container">
+            <p>&copy; 2026 Haekal. seng penting jos jis.</p>
+            <p>e64 / 8203</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
